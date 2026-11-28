@@ -1,1 +1,2 @@
 # Buongiollo a tutti questo e' un test tattico
+# Test numero 2 solo per verificare l'uso di VSC come commit message editor
